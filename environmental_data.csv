@@ -1,0 +1,44 @@
+provider,model,energy_wh,energy_sd_wh,co2e_g,water_ml,evidence,method_and_source
+OpenAI,GPT-5.1,8.762,NA,2.9812,40.4518,E,"Author estimate: Jegham et al. energy equation (Large size class, H100, PUE 1.12) x calibration 0.97; carbon and water from provider factors"
+OpenAI,GPT-5 Pro,NA,NA,NA,NA,NA,No model-specific value: no dashboard entry and no latency/throughput data at the data cutoff
+OpenAI,GPT-5 mini,4.83,1.01,1.64,22.30,3P,"Jegham et al. (2025) dashboard value, medium prompt (GPT-5 mini, medium reasoning effort)"
+OpenAI,GPT-5 nano,0.61,0.10,0.21,2.79,3P,"Jegham et al. (2025) dashboard value, medium prompt (GPT-5 nano, minimal reasoning effort)"
+OpenAI,GPT-5,6.66,1.80,2.26,30.76,3P,"Jegham et al. (2025) dashboard value, medium prompt (GPT-5, low reasoning effort)"
+OpenAI,GPT-4.1,2.37,0.65,0.81,10.95,3P,"Jegham et al. (2025) dashboard value, medium prompt"
+OpenAI,GPT-4o,1.71,0.57,0.58,7.89,3P,"Jegham et al. (2025) dashboard value, medium prompt (GPT-4o, November 2024 release)"
+OpenAI,GPT-4 Turbo,7.73,2.44,2.63,35.69,3P,"Jegham et al. (2025) dashboard value, medium prompt"
+OpenAI,GPT-3.5 Turbo,2.00,0.42,0.68,9.24,3P,"Jegham et al. (2025) dashboard value, medium prompt"
+Google,Gemini 3 Pro (preview),8.763,NA,2.0243,12.0511,E,"Author estimate: Jegham et al. energy equation (Large size class, H100, PUE 1.09) x calibration 0.97; carbon and water from provider factors"
+Google,Gemini 2.5 Pro,2.660091673,0.41016886,0.614481176,3.658236163,3P,"Jegham et al. (2025) dashboard value, medium prompt (Gemini 2.5 Pro, Google AI Studio)"
+Google,Gemini 2.5 Flash,0.34746006,0.041552104,0.080263274,0.477837275,3P,"Jegham et al. (2025) dashboard value, medium prompt (Gemini 2.5 Flash, Vertex AI)"
+Google,Gemini 2.5 Flash-Lite,0.243,NA,0.0561,0.3342,E,"Author estimate: Jegham et al. energy equation (Small size class, H100, PUE 1.09) x calibration 0.97; carbon and water from provider factors"
+Google,Gemini 2.0 Flash,0.689,NA,0.1592,0.9475,E,"Author estimate: Jegham et al. energy equation (Medium size class, H100, PUE 1.09) x calibration 0.97; carbon and water from provider factors"
+Google,Gemini 1.5 Pro,NA,NA,NA,NA,NA,No model-specific value: no dashboard entry and no latency/throughput data at the data cutoff
+Google,Gemini 1.5 Flash,NA,NA,NA,NA,NA,No model-specific value: no dashboard entry and no latency/throughput data at the data cutoff
+Google,Gemini 1.0 Ultra,NA,NA,NA,NA,NA,No model-specific value: no dashboard entry and no latency/throughput data at the data cutoff
+Google,Gemini 1.0 Pro,NA,NA,NA,NA,NA,No model-specific value: no dashboard entry and no latency/throughput data at the data cutoff
+Anthropic,Claude Sonnet 4.5,3.34,0.32,1.0,17.65,3P,"Jegham et al. (2025) dashboard value, medium prompt"
+Anthropic,Claude Haiku 4.5,4.05,0.97,1.22,21.39,3P,"Jegham et al. (2025) dashboard value, medium prompt"
+Anthropic,Claude Opus 4.1,5.24,0.73,1.57,27.67,3P,"Jegham et al. (2025) dashboard value, medium prompt"
+Anthropic,Claude 3.5 Sonnet,NA,NA,NA,NA,NA,No model-specific value: no dashboard entry and no latency/throughput data at the data cutoff
+Anthropic,Claude 3.5 Haiku,4.43,0.29,1.33,23.36,3P,"Jegham et al. (2025) dashboard value, medium prompt"
+Anthropic,Claude 3 Sonnet,NA,NA,NA,NA,NA,No model-specific value: no dashboard entry and no latency/throughput data at the data cutoff
+Anthropic,Claude 3 Haiku,2.02,0.24,0.6,10.64,3P,"Jegham et al. (2025) dashboard value, medium prompt"
+Anthropic,Claude 3 Opus,9.41,0.94,2.82,49.64,3P,"Jegham et al. (2025) dashboard value, medium prompt"
+Meta,LLaMA 4 Maverick,0.16,0.01,0.05,0.85,3P,"Jegham et al. (2025) dashboard value, medium prompt"
+Meta,LLaMA 4 Scout,0.17,0.02,0.05,0.88,3P,"Jegham et al. (2025) dashboard value, medium prompt"
+Meta,LLaMA 3.1 405B,9.08,0.53,2.73,47.95,3P,"Jegham et al. (2025) dashboard value, medium prompt (LLaMA 3.1 405B, standard deployment)"
+Meta,LLaMA 3 70B,2.92,0.09,0.88,15.43,3P,"Jegham et al. (2025) dashboard value, medium prompt"
+Meta,LLaMA 2 70B,NA,NA,NA,NA,NA,No model-specific value: no dashboard entry and no latency/throughput data at the data cutoff
+Meta,LLaMA 1 65B,1.108,NA,0.3298,5.8453,E,"Author estimate: measured 3.5 J per output token for LLaMA 65B (Samsi et al., 2023) x 1,000 tokens x PUE 1.14; carbon and water from provider factors"
+DeepSeek,DeepSeek-R1,23.35,8.93,14.01,162.53,3P,"Jegham et al. (2025) dashboard value, medium prompt (DeepSeek-R1 served by DeepSeek)"
+DeepSeek,DeepSeek-V3,8.61,0.7,5.17,59.95,3P,"Jegham et al. (2025) dashboard value, medium prompt (DeepSeek-V3 served by DeepSeek)"
+xAI,Grok 4 Fast (non-reasoning),0.77,NA,0.2972,2.6063,E,"Author estimate: Jegham et al. energy equation (Medium size class, H100, PUE 1.4) x calibration 0.97; carbon and water from provider factors"
+xAI,Grok 4,10.76,3.26,4.14,36.4,3P,"Jegham et al. (2025) dashboard value, medium prompt"
+xAI,Grok 3 Fast,8.8,2.05,3.39,29.75,3P,"Jegham et al. (2025) dashboard value, medium prompt"
+xAI,Grok 1 family,NA,NA,NA,NA,NA,No model-specific value: no dashboard entry and no latency/throughput data at the data cutoff
+Mistral,Mistral Medium 3.1,4.69,NA,1.6,21.68,E,"Author estimate: dashboard value of direct predecessor (Mistral Medium 3), medium prompt"
+Mistral,Codestral 25.01,NA,NA,NA,NA,NA,No model-specific value: no dashboard entry and no latency/throughput data at the data cutoff
+Mistral,Mistral Small 3.2,0.508,NA,0.1727,2.3459,E,"Author estimate: Jegham et al. energy equation (Small size class, H100, PUE 1.12) x calibration 0.97; carbon and water from provider factors"
+Mistral,Magistral Medium 1.2,8.064,NA,2.7418,37.2384,E,"Author estimate: Jegham et al. energy equation (Large size class, H100, PUE 1.12) x calibration 0.97; carbon and water from provider factors"
+Mistral,Mistral Large 24.11,5.53,NA,1.88,25.52,E,"Author estimate: dashboard value of direct predecessor (Mistral Large 2 (Azure)), medium prompt"

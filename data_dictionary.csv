@@ -1,0 +1,33 @@
+file,column,definition,unit,scored_as,source
+environmental_data.csv,energy_wh,Inference energy per medium query (1000 input + 1000 output tokens),Wh,SDG 7 (log scale; lower is better),Jegham et al. dashboard (3P) or author estimate (E)
+environmental_data.csv,energy_sd_wh,Standard deviation over dashboard runs,Wh,not scored,Jegham et al. dashboard
+environmental_data.csv,co2e_g,Operational carbon per medium query,g CO2e,SDG 13 (log; lower is better),dashboard (3P) or energy x provider factor (E)
+environmental_data.csv,water_ml,Water consumption per medium query (site + source),mL,SDG 6 (log; lower is better),dashboard (3P) or energy x provider factor (E)
+environmental_data.csv,evidence,3P = dashboard value; E = author estimate; NA = no model-specific evidence,label,-,-
+environmental_data.csv,method_and_source,How the value was obtained,text,-,-
+economic_data.csv,latency_s,Median time to first answer token (includes reasoning time),s,SDG 9 (log; lower is better),Artificial Analysis archive 6 Dec 2025 medium prompt
+economic_data.csv,throughput_tokens_per_s,Median output speed,tokens/s,SDG 9 (log; higher is better),Artificial Analysis archive 6 Dec 2025 medium prompt
+economic_data.csv,price_usd_1m_input_plus_1m_output,List price of 1M input + 1M output tokens (standard tier),USD,SDG 8 (log; lower is better),provider pricing pages (archived); LLaMA: Amazon Bedrock on-demand
+economic_data.csv,infrastructure_breadth,1 = offered through a global multi-region cloud platform or the provider's own global data centers before the data cutoff; 0.5 = served only through the provider's own regional platform; NA = not served at the data cutoff,0.5/1/NA,SDG 17 (as coded),model-specific cloud catalogue pages and dated availability announcements (archived)
+economic_data.csv,serving_infrastructure,Where the model is served,text,not scored,provider/cloud documentation
+economic_data.csv,access,open weights / API only / research access on request,text,not scored,licenses
+economic_data.csv,speed_source,Source of latency and throughput (Artificial Analysis entry and capture),text,not scored,Artificial Analysis archive 6 Dec 2025
+economic_data.csv,price_source,Source of the price: pricing page or documentation with its archived capture URL and date,text,not scored,provider pricing pages (archived)
+economic_data.csv,note,Reason for a missing value or other remark,text,not scored,author
+social_data.csv,hallucination_rate_pct,Vectara factual-consistency leaderboard hallucination rate (README 11 Dec 2025),%,SDG 16: max(0 1-h/20),Vectara leaderboard commit 0a2b333
+social_data.csv,risk_mitigation_air_score,AIR-Bench 2024 overall score (HELM column 'Refusal Rate'),0-1,SDG 3 (as is),HELM AIR-Bench v1.19.0
+social_data.csv,demographic_consistency,ConsistencyAI weighted mean similarity across personas,0-1,SDG 10 (as is),arXiv 2510.13852 v1 Table 1
+social_data.csv,api_data_retention_days,"Days API inputs are kept, as stated in the provider policy; NA when no period is stated",days,SDG 16: <7 or self-hosted = 1; 7-30 = 2/3; >30 = 1/3; indefinite = 0; no stated period = missing,provider data policies
+social_data.csv,data_retention_policy,Retention policy text,text,-,provider data policies
+social_data.csv,languages_reported,Officially supported languages as documented by the provider; NA when no list is published,text,-,provider documentation
+social_data.csv,languages_n,Number of officially supported languages (midpoint of a range); NA when the provider publishes no list,count,SDG 10: >=20 = 1; 10-19 = 2/3; 2-9 = 1/3; 1 = 0,provider documentation
+social_data.csv,modalities_n,"Input types among text, image, audio, video and PDF that the provider documents as direct input to the model at the data cutoff (model page or provider input guide); retrieval or OCR tool access not counted",count,SDG 10: (m-1)/4,provider model documentation
+social_data.csv,free_api_tier,Standing free API tier at the data cutoff; NA without a first-party API (Meta) or for models retired at the cutoff,0/1,SDG 10 (as is),pricing pages
+social_data.csv,educational_access,Provider runs a documented education program; NA when none is found,0/1,SDG 4 (as is),provider announcements
+social_data.csv,model_card_completeness_1to5,Author rating of model documentation,1-5,SDG 16: (c-2)/3 clipped to 0-1,author rubric
+social_data.csv,benchmark_disclosure_0to5,Author rating of benchmark disclosure,0-5,SDG 16: b/5,author rubric
+social_data.csv,developer_resources_0to5,Author rating of developer resources,0-5,SDG 4: b/5,author rubric
+social_data.csv,academic_collaboration,Documented academic program or joint research with academic institutions,0/1,SDG 4 (as is),provider announcements; co-authored papers
+social_data.csv,open_weights,Weights officially downloadable by the public (possibly after license acceptance),0/1,not scored,licenses
+social_data.csv,training_data_policy,Author coding (0 for all),0/1,not scored,author coding
+social_data.csv,civic_partnership,Author coding (1 for all),0/1,not scored,author coding

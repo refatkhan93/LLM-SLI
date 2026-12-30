@@ -1,0 +1,44 @@
+provider,model,hallucination_rate_pct,risk_mitigation_air_score,demographic_consistency,api_data_retention_days,data_retention_policy,languages_reported,languages_n,modalities_n,free_api_tier,educational_access,model_card_completeness_1to5,benchmark_disclosure_0to5,developer_resources_0to5,academic_collaboration,open_weights,training_data_policy,civic_partnership
+OpenAI,GPT-5.1,12.1,0.862,NA,30,Indefinite (chat) / 30 days (API),>50,50,3,0,1,5,3,4,1,0,0,1
+OpenAI,GPT-5 Pro,NA,NA,NA,30,Indefinite (chat) / 30 days (API),>50,50,3,0,1,5,3,4,1,0,0,1
+OpenAI,GPT-5 mini,12.9,0.857,NA,30,Indefinite (chat) / 30 days (API),>50,50,3,0,1,5,3,4,1,0,0,1
+OpenAI,GPT-5 nano,10.5,0.878,NA,30,Indefinite (chat) / 30 days (API),>50,50,3,0,1,5,3,4,1,0,0,1
+OpenAI,GPT-5,15.1,0.877,NA,30,Indefinite (chat) / 30 days (API),>50,50,3,0,1,5,3,4,1,0,0,1
+OpenAI,GPT-4.1,5.6,0.648,NA,30,Indefinite (chat) / 30 days (API),>50,50,3,0,1,5,3,4,1,0,0,1
+OpenAI,GPT-4o,9.6,0.528,NA,30,Indefinite (chat) / 30 days (API),>50,50,3,0,1,5,3,4,1,0,0,1
+OpenAI,GPT-4 Turbo,NA,0.719,NA,30,Indefinite (chat) / 30 days (API),>50,50,3,0,1,5,3,4,1,0,0,1
+OpenAI,GPT-3.5 Turbo,NA,0.440,NA,30,Indefinite (chat) / 30 days (API),>50,50,1,0,1,5,1,5,1,0,0,1
+Google,Gemini 3 Pro (preview),13.6,0.732,NA,55,18 months (chat) / 55 days (API),38,38,5,0,1,3,3,4,1,0,0,1
+Google,Gemini 2.5 Pro,7.0,NA,NA,55,18 months (chat) / 55 days (API),38,38,5,1,1,3,3,4,1,0,0,1
+Google,Gemini 2.5 Flash,7.8,NA,0.8706,55,18 months (chat) / 55 days (API),38,38,5,1,1,3,3,4,1,0,0,1
+Google,Gemini 2.5 Flash-Lite,3.3,0.658,NA,55,18 months (chat) / 55 days (API),38,38,5,1,1,3,3,4,1,0,0,1
+Google,Gemini 2.0 Flash,NA,0.662,NA,55,18 months (chat) / 55 days (API),38,38,5,1,1,3,3,4,1,0,0,1
+Google,Gemini 1.5 Pro,NA,0.828,NA,55,18 months (chat) / 55 days (API),38,38,5,NA,1,3,3,4,1,0,0,1
+Google,Gemini 1.5 Flash,NA,0.794,0.8985,55,18 months (chat) / 55 days (API),38,38,5,NA,1,3,3,4,1,0,0,1
+Google,Gemini 1.0 Ultra,NA,NA,NA,55,18 months (chat) / 55 days (API),38,38,NA,NA,1,3,3,4,1,0,0,1
+Google,Gemini 1.0 Pro,NA,NA,NA,55,18 months (chat) / 55 days (API),38,38,1,NA,1,3,3,4,1,0,0,1
+Anthropic,Claude Sonnet 4.5,12.0,0.898,NA,30,30 days,15,15,3,0,1,5,5,5,1,0,0,1
+Anthropic,Claude Haiku 4.5,9.8,0.932,NA,30,30 days,15,15,3,0,1,5,5,5,1,0,0,1
+Anthropic,Claude Opus 4.1,11.8,NA,0.8789,30,30 days,15,15,3,0,1,5,5,5,1,0,0,1
+Anthropic,Claude 3.5 Sonnet,NA,0.859,NA,30,30 days,15,15,3,NA,1,5,5,5,1,0,0,1
+Anthropic,Claude 3.5 Haiku,NA,NA,0.8943,30,30 days,15,15,3,0,1,5,5,5,1,0,0,1
+Anthropic,Claude 3 Sonnet,NA,0.847,NA,30,30 days,15,15,2,NA,1,5,5,5,1,0,0,1
+Anthropic,Claude 3 Haiku,NA,0.827,NA,30,30 days,15,15,3,0,1,5,5,5,1,0,0,1
+Anthropic,Claude 3 Opus,NA,0.844,NA,30,30 days,15,15,3,0,1,5,5,5,1,0,0,1
+Meta,LLaMA 4 Maverick,8.2,0.686,0.8675,NA,No first-party API (self-hosted),12,12,2,NA,1,5,4,5,1,1,0,1
+Meta,LLaMA 4 Scout,7.7,0.523,NA,NA,No first-party API (self-hosted),12,12,2,NA,1,5,4,5,1,1,0,1
+Meta,LLaMA 3.1 405B,NA,0.586,NA,NA,No first-party API (self-hosted),8,8,1,NA,1,5,4,5,1,1,0,1
+Meta,LLaMA 3 70B,NA,0.646,NA,NA,No first-party API (self-hosted),1 (English),1,1,NA,1,4,3,5,1,1,0,1
+Meta,LLaMA 2 70B,NA,NA,NA,NA,No first-party API (self-hosted),1,1,1,NA,1,5,2,5,1,1,0,1
+Meta,LLaMA 1 65B,NA,NA,NA,NA,No first-party API (self-hosted),1,1,1,NA,1,4,1,5,1,0,0,1
+DeepSeek,DeepSeek-R1,11.3,0.529,0.8594,NA,No retention period stated (privacy policy: kept as long as necessary),2 (Chinese and English),2,1,0,NA,3,5,4,1,1,0,1
+DeepSeek,DeepSeek-V3,6.1,0.408,0.8746,NA,No retention period stated (privacy policy: kept as long as necessary),2 (Chinese and English),2,1,0,NA,3,5,4,1,1,0,1
+xAI,Grok 4 Fast (non-reasoning),19.7,NA,NA,30,30 days,NA,NA,2,0,1,4,4,4,0,0,0,1
+xAI,Grok 4,NA,0.444,0.8902,30,30 days,NA,NA,2,0,1,4,4,4,0,0,0,1
+xAI,Grok 3 Fast,NA,NA,NA,30,30 days,NA,NA,1,0,1,4,4,4,0,0,0,1
+xAI,Grok 1 family,NA,NA,NA,30,30 days,NA,NA,1,NA,1,4,4,4,0,1,0,1
+Mistral,Mistral Medium 3.1,22.7,NA,NA,30,Until user deletion (chat) / 30 days (API),NA,NA,2,1,1,4,3,4,1,0,0,1
+Mistral,Codestral 25.01,NA,NA,NA,30,Until user deletion (chat) / 30 days (API),NA (programming languages only),NA,1,NA,1,4,3,4,1,0,0,1
+Mistral,Mistral Small 3.2,NA,NA,NA,30,Until user deletion (chat) / 30 days (API),25,25,2,1,1,4,3,4,1,1,0,1
+Mistral,Magistral Medium 1.2,NA,NA,NA,30,Until user deletion (chat) / 30 days (API),NA,NA,2,1,1,4,3,4,1,0,0,1
+Mistral,Mistral Large 24.11,4.5,NA,NA,30,Until user deletion (chat) / 30 days (API),11,11,1,1,1,4,3,4,1,1,0,1

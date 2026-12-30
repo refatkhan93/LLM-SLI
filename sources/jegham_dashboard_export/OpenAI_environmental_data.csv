@@ -1,0 +1,75 @@
+Model,Company,Query Length,length,Mean Combined Energy (Wh),Std Combined Energy (Wh),Mean Combined Carbon (gCO2e),Std Combined Carbon (gCO2e),"Mean Combined Water (Site & Source, mL)","Std Combined Water (Site & Source, mL)"
+GPT-5 nano (medium),OpenAI,300,Short,1.12,0.24,0.38,0.08,5.17,1.13
+GPT-5 nano (minimal),OpenAI,300,Short,0.21,0.05,0.07,0.02,0.99,0.23
+GPT-4.1 nano,OpenAI,300,Short,0.21,0.10,0.07,0.03,0.99,0.45
+GPT-5 mini (high),OpenAI,300,Short,3.15,0.00,1.07,0.00,14.53,0.00
+GPT-5 mini (medium),OpenAI,300,Short,2.50,0.70,0.85,0.24,11.54,3.23
+o4-mini (high),OpenAI,300,Short,1.16,0.19,0.39,0.06,5.34,0.86
+GPT-4.1 mini,OpenAI,300,Short,0.54,0.08,0.18,0.03,2.50,0.38
+GPT-5 mini (minimal),OpenAI,300,Short,0.60,0.09,0.20,0.03,2.77,0.43
+GPT-4o mini,OpenAI,300,Short,0.69,0.16,0.23,0.06,3.17,0.75
+o3-mini (high),OpenAI,300,Short,2.47,0.23,0.84,0.08,11.39,1.08
+o3-mini,OpenAI,300,Short,1.09,0.32,0.37,0.11,5.04,1.49
+GPT-5 (medium),OpenAI,300,Short,6.00,1.55,2.04,0.53,27.70,7.15
+o3,OpenAI,300,Short,1.20,0.37,0.41,0.12,5.55,1.69
+GPT-5 (low),OpenAI,300,Short,2.81,0.80,0.95,0.27,12.96,3.72
+GPT-5 (minimal),OpenAI,300,Short,0.80,0.18,0.27,0.06,3.70,0.82
+GPT-4.1,OpenAI,300,Short,0.79,0.23,0.27,0.08,3.63,1.05
+GPT-4o (Nov),OpenAI,300,Short,0.53,0.12,0.18,0.04,2.47,0.56
+o1,OpenAI,300,Short,2.22,0.38,0.75,0.13,10.25,1.75
+GPT-4o (Aug),OpenAI,300,Short,0.63,0.21,0.21,0.07,2.91,0.95
+GPT-4o (May),OpenAI,300,Short,0.62,0.15,0.21,0.05,2.85,0.70
+GPT-4 Turbo,OpenAI,300,Short,2.43,0.93,0.82,0.32,11.20,4.29
+GPT-3.5 Turbo,OpenAI,300,Short,0.64,0.14,0.22,0.05,2.97,0.63
+GPT-4o (ChatGPT),OpenAI,300,Short,0.33,0.06,0.11,0.02,1.52,0.29
+GPT-4o (Mar),OpenAI,300,Short,0.31,0.06,0.10,0.02,1.42,0.26
+GPT-4,OpenAI,300,Short,2.09,0.65,0.71,0.22,9.65,3.01
+o3-pro,OpenAI,300,Short,14.29,2.52,4.86,0.86,65.98,11.62
+GPT-5 nano (minimal),OpenAI,1000,Medium,0.61,0.10,0.21,0.03,2.79,0.46
+GPT-4.1 nano,OpenAI,1000,Medium,0.55,0.20,0.19,0.07,2.53,0.92
+GPT-5 mini (medium),OpenAI,1000,Medium,4.83,1.01,1.64,0.34,22.30,4.66
+GPT-4.1 mini,OpenAI,1000,Medium,1.71,0.26,0.58,0.09,7.89,1.22
+GPT-5 mini (minimal),OpenAI,1000,Medium,1.82,0.40,0.62,0.14,8.39,1.84
+GPT-4o mini,OpenAI,1000,Medium,2.23,0.42,0.76,0.14,10.31,1.95
+o3-mini (high),OpenAI,1000,Medium,4.85,0.00,1.65,0.00,22.39,0.00
+o3-mini,OpenAI,1000,Medium,2.41,0.49,0.82,0.16,11.12,2.24
+o3,OpenAI,1000,Medium,3.87,0.86,1.32,0.29,17.89,3.97
+GPT-5 (low),OpenAI,1000,Medium,6.66,1.80,2.26,0.61,30.76,8.29
+GPT-5 (minimal),OpenAI,1000,Medium,2.93,0.94,1.00,0.32,13.55,4.34
+GPT-4.1,OpenAI,1000,Medium,2.37,0.65,0.81,0.22,10.95,3.02
+GPT-4o (Nov),OpenAI,1000,Medium,1.71,0.57,0.58,0.19,7.89,2.62
+o1,OpenAI,1000,Medium,3.72,0.59,1.26,0.20,17.17,2.71
+GPT-4o (Aug),OpenAI,1000,Medium,2.69,1.19,0.92,0.40,12.43,5.47
+GPT-4o (May),OpenAI,1000,Medium,2.30,0.83,0.78,0.28,10.61,3.82
+GPT-4 Turbo,OpenAI,1000,Medium,7.73,2.44,2.63,0.83,35.69,11.26
+GPT-3.5 Turbo,OpenAI,1000,Medium,2.00,0.42,0.68,0.14,9.24,1.96
+GPT-4o (ChatGPT),OpenAI,1000,Medium,0.91,0.08,0.31,0.03,4.18,0.37
+GPT-4o (Mar),OpenAI,1000,Medium,0.93,0.11,0.32,0.04,4.28,0.50
+GPT-4,OpenAI,1000,Medium,8.30,2.89,2.82,0.98,38.35,13.33
+o3-pro,OpenAI,1000,Medium,13.08,3.28,4.45,1.12,60.42,15.15
+GPT-5 nano (high),OpenAI,1500,Long,7.62,2.12,2.59,0.72,35.19,9.81
+GPT-5 nano (medium),OpenAI,1500,Long,4.20,1.06,1.43,0.36,19.39,4.89
+GPT-5 nano (minimal),OpenAI,1500,Long,0.77,0.10,0.26,0.03,3.54,0.46
+GPT-4.1 nano,OpenAI,1500,Long,0.70,0.20,0.24,0.07,3.21,0.93
+GPT-5 mini (high),OpenAI,1500,Long,12.00,2.60,4.08,0.88,55.42,11.99
+GPT-5 mini (medium),OpenAI,1500,Long,6.31,1.76,2.14,0.60,29.13,8.13
+o4-mini (high),OpenAI,1500,Long,8.31,2.73,2.82,0.93,38.37,12.61
+GPT-4.1 mini,OpenAI,1500,Long,2.34,0.50,0.80,0.17,10.82,2.30
+GPT-5 mini (minimal),OpenAI,1500,Long,2.58,0.53,0.88,0.18,11.92,2.45
+GPT-4o mini,OpenAI,1500,Long,3.65,1.01,1.24,0.34,16.88,4.68
+o3-mini (high),OpenAI,1500,Long,5.07,0.82,1.72,0.28,23.40,3.79
+o3-mini,OpenAI,1500,Long,3.42,0.45,1.16,0.15,15.79,2.07
+GPT-5 (high),OpenAI,1500,Long,18.97,5.21,6.45,1.77,87.61,24.06
+GPT-5 (medium),OpenAI,1500,Long,12.33,2.07,4.19,0.71,56.94,9.58
+o3,OpenAI,1500,Long,10.68,2.11,3.63,0.72,49.34,9.73
+GPT-5 (low),OpenAI,1500,Long,7.52,3.08,2.56,1.05,34.70,14.23
+GPT-5 (minimal),OpenAI,1500,Long,4.84,1.32,1.65,0.45,22.37,6.09
+GPT-4.1,OpenAI,1500,Long,5.07,1.45,1.73,0.49,23.43,6.71
+GPT-4o (Nov),OpenAI,1500,Long,2.85,0.90,0.97,0.31,13.15,4.17
+o1,OpenAI,1500,Long,6.64,1.26,2.26,0.43,30.66,5.82
+GPT-4o (Aug),OpenAI,1500,Long,5.76,4.47,1.96,1.52,26.58,20.64
+GPT-4o (May),OpenAI,1500,Long,5.44,1.59,1.85,0.54,25.11,7.32
+GPT-4 Turbo,OpenAI,1500,Long,12.75,3.91,4.33,1.33,58.87,18.04
+GPT-4o (ChatGPT),OpenAI,1500,Long,1.92,0.22,0.65,0.08,8.86,1.02
+GPT-4o (Mar),OpenAI,1500,Long,1.93,0.33,0.66,0.11,8.91,1.51
+o3-pro,OpenAI,1500,Long,36.60,9.26,12.45,3.15,169.03,42.77

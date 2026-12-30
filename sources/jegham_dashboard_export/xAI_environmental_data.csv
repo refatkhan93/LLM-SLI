@@ -1,0 +1,13 @@
+Model,Company,Query Length,length,Size,Mean Combined Energy (Wh),Std Combined Energy (Wh),Mean Combined Carbon (gCO2e),Std Combined Carbon (gCO2e),"Mean Combined Water (Site & Source, mL)","Std Combined Water (Site & Source, mL)"
+Grok 4,xAI,300,Short,Large,5.10,0.78,1.96,0.30,17.26,2.63
+Grok 3 mini Reasoning (high) Fast,xAI,300,Short,Medium,0.39,0.07,0.15,0.03,1.32,0.22
+Grok 3 mini Reasoning (high),xAI,300,Short,Medium,0.36,0.05,0.14,0.02,1.23,0.18
+Grok 3 Fast,xAI,300,Short,Large,2.50,0.91,0.96,0.35,8.46,3.08
+Grok 4,xAI,1000,Medium,Large,10.76,3.26,4.14,1.26,36.40,11.04
+Grok 3 mini Reasoning (high) Fast,xAI,1000,Medium,Medium,1.06,0.24,0.41,0.09,3.59,0.80
+Grok 3 mini Reasoning (high),xAI,1000,Medium,Medium,1.06,0.20,0.41,0.08,3.59,0.67
+Grok 3 Fast,xAI,1000,Medium,Large,8.80,2.05,3.39,0.79,29.75,6.93
+Grok 4,xAI,1500,Long,Large,17.29,2.97,6.66,1.14,58.48,10.05
+Grok 3 mini Reasoning (high) Fast,xAI,1500,Long,Medium,2.15,0.29,0.83,0.11,7.26,0.98
+Grok 3 mini Reasoning (high),xAI,1500,Long,Medium,2.19,0.33,0.84,0.13,7.41,1.11
+Grok 3 Fast,xAI,1500,Long,Large,13.45,4.12,5.18,1.59,45.48,13.94

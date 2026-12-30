@@ -1,0 +1,8 @@
+Model,Company,Query Length,length,Size,Mean Combined Energy (Wh),Std Combined Energy (Wh),Mean Combined Carbon (gCO2e),Std Combined Carbon (gCO2e),"Mean Combined Water (Site & Source, mL)","Std Combined Water (Site & Source, mL)"
+Gemini 2.5 Pro (AI Studio),Google,300,Short,Large,1.631736512,0.127650501,0.376931134,0.029487266,2.244011955,0.175548716
+Gemini 2.5 Flash (Vertex),Google,300,Short,Large,0.522801708,0.128093179,0.120767194,0.029589524,0.718972257,0.176157501
+Gemini 2.5 Pro (AI Studio),Google,1000,Medium,Large,2.660091673,0.41016886,0.614481176,0.094749007,3.658236163,0.564076258
+Gemini 2.5 Flash (Vertex),Google,1000,Medium,Large,0.34746006,0.041552104,0.080263274,0.009598536,0.477837275,0.057143673
+Gemini 2.5 Pro Vertex,Google,1500,Long,Large,3.816396069,0.624910077,0.881587492,0.144354228,5.248419914,0.859394683
+Gemini 2.5 Pro (AI Studio),Google,1500,Long,Large,3.954734449,1.41385975,0.913543658,0.326601602,5.438666917,1.944381436
+Gemini 2.5 Flash (Vertex),Google,1500,Long,Large,1.395718152,0.399220894,0.322410893,0.092220027,1.919432578,0.549020294
